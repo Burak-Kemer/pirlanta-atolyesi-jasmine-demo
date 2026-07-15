@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+
+  <title>Pırlanta Atolyesi Jasmine — HRD &amp; GIA Sertifikalı Kişiye Özel Tasarım</title>
+  <meta name="description" content="15 yıllık deneyim, HRD ve GIA uluslararası sertifikalı pırlantalar, kişiye özel tasarım. Jasmine Atolyesi'nde hayalinizdeki mücevheri birlikte yaratalım." />
+  <meta name="keywords" content="pırlanta, HRD sertifikalı, GIA sertifikalı, nişan yüzüğü, özel tasarım takı, pırlanta kolye, pırlanta bileklik" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Pırlanta Atolyesi Jasmine" />
+  <meta property="og:description" content="HRD &amp; GIA sertifikalı, kişiye özel pırlanta tasarımı." />
+  <meta property="og:type"        content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- ── PROGRESS BAR ─────────────────────── -->
+<div id="progress-bar"></div>
+
+<!-- ── LOADING SCREEN ───────────────────── -->
+<div id="loader">
+  <div class="loader-diamond">
+    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="50,5 95,35 80,95 20,95 5,35" fill="none" stroke="#c9a96e" stroke-width="1.5"/>
+      <polygon points="50,5 95,35 50,50" fill="rgba(201,169,110,0.08)" stroke="#c9a96e" stroke-width="0.8"/>
+      <polygon points="5,35 50,50 20,95"  fill="rgba(201,169,110,0.06)" stroke="#c9a96e" stroke-width="0.8"/>
+      <polygon points="95,35 80,95 50,50" fill="rgba(201,169,110,0.06)" stroke="#c9a96e" stroke-width="0.8"/>
+      <polygon points="20,95 80,95 50,50" fill="rgba(201,169,110,0.1)"  stroke="#c9a96e" stroke-width="0.8"/>
+      <line x1="50" y1="5"  x2="50" y2="50" stroke="rgba(201,169,110,0.3)" stroke-width="0.5"/>
+      <line x1="5"  y1="35" x2="95" y2="35" stroke="rgba(201,169,110,0.3)" stroke-width="0.5"/>
+    </svg>
+  </div>
+  <p class="loader-text">Jasmine</p>
+  <div class="loader-bar-wrap"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ── CUSTOM CURSOR ────────────────────── -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ── NAVBAR ───────────────────────────── -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        Jasmine
+        <span>Pırlanta Atolyesi</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#collections">Koleksiyonlar</a></li>
+        <li><a href="#four-c">4C Rehberi</a></li>
+        <li><a href="#custom">Özel Tasarım</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#faq">SSS</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold-outline" style="padding:10px 22px;font-size:0.65rem;">Teklif Al</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay" id="mobileOverlay">
+  <a href="#collections">Koleksiyonlar</a>
+  <a href="#four-c">4C Rehberi</a>
+  <a href="#custom">Özel Tasarım</a>
+  <a href="#gallery">Galeri</a>
+  <a href="#faq">SSS</a>
+  <a href="#contact">İletişim</a>
+  <a href="#contact" class="btn btn-gold mobile-overlay-cta" style="margin-top:8px;">Teklif Al</a>
+</div>
+
+<!-- ── HERO ─────────────────────────────── -->
+<section id="hero">
+  <div class="hero-particles"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-glow"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          HRD &amp; GIA Uluslararası Sertifikalı
+        </div>
+        <h1 class="hero-title">
+          Her Pırlanta<br />Bir <em>Hikâye</em> Taşır
+        </h1>
+        <p class="hero-subtitle">
+          15 yıllık atolye deneyimi ve kişiye özel tasarım anlayışıyla, hayalinizdeki mücevheri gerçeğe dönüştürüyoruz.
+        </p>
+        <div class="hero-btns">
+          <a href="#collections" class="btn btn-gold">Koleksiyonu Keşfet</a>
+          <a href="#custom" class="btn btn-outline">Özel Tasarım</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="hero-stat-num" data-count="500" data-suffix="+">0</span>
+            <span class="hero-stat-label">Mutlu Müşteri</span>
+          </div>
+          <div>
+            <span class="hero-stat-num" data-count="15" data-suffix="+">0</span>
+            <span class="hero-stat-label">Yıl Deneyim</span>
+          </div>
+          <div>
+            <span class="hero-stat-num" data-count="1200" data-suffix="+">0</span>
+            <span class="hero-stat-label">Özel Tasarım</span>
+          </div>
+          <div>
+            <span class="hero-stat-num" data-count="100" data-suffix="%">0</span>
+            <span class="hero-stat-label">Sertifikalı</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal from-right">
+        <div class="hero-diamond-container">
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+          <div class="hero-ring hero-ring-3"></div>
+          <div class="hero-orbit"><div class="hero-orbit-dot"></div></div>
+          <svg class="hero-diamond-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Main diamond outline -->
+            <polygon points="200,30 370,140 320,370 80,370 30,140"
+              fill="none" stroke="#c9a96e" stroke-width="1.5"/>
+            <!-- Inner facets -->
+            <polygon points="200,30 370,140 200,200" fill="rgba(201,169,110,0.07)" stroke="#9a7a45" stroke-width="0.8"/>
+            <polygon points="30,140 200,200 80,370"  fill="rgba(201,169,110,0.05)" stroke="#9a7a45" stroke-width="0.8"/>
+            <polygon points="370,140 320,370 200,200" fill="rgba(201,169,110,0.05)" stroke="#9a7a45" stroke-width="0.8"/>
+            <polygon points="80,370 320,370 200,200" fill="rgba(201,169,110,0.1)"  stroke="#9a7a45" stroke-width="0.8"/>
+            <!-- Girdle -->
+            <line x1="200" y1="30"  x2="200" y2="200" stroke="rgba(201,169,110,0.25)" stroke-width="0.8"/>
+            <line x1="30"  y1="140" x2="370" y2="140" stroke="rgba(201,169,110,0.25)" stroke-width="0.8"/>
+            <line x1="80"  y1="370" x2="200" y2="200" stroke="rgba(201,169,110,0.2)"  stroke-width="0.8"/>
+            <line x1="320" y1="370" x2="200" y2="200" stroke="rgba(201,169,110,0.2)"  stroke-width="0.8"/>
+            <!-- Culet -->
+            <circle cx="200" cy="200" r="4" fill="#c9a96e" opacity="0.7"/>
+            <!-- Crown highlights -->
+            <polygon points="200,30 265,100 200,140 135,100"
+              fill="rgba(232,213,163,0.12)" stroke="rgba(201,169,110,0.4)" stroke-width="0.8"/>
+            <!-- Shimmer lines -->
+            <line x1="135" y1="100" x2="200" y2="200" stroke="rgba(201,169,110,0.15)" stroke-width="0.8"/>
+            <line x1="265" y1="100" x2="200" y2="200" stroke="rgba(201,169,110,0.15)" stroke-width="0.8"/>
+          </svg>
+          <div class="hero-cert-badges">
+            <span class="hero-cert-badge">HRD</span>
+            <span class="hero-cert-badge">GIA</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-hint-line"></div>
+    Keşfet
+  </div>
+</section>
+
+<!-- ── CERTS BANNER ──────────────────────── -->
+<div id="certs-banner">
+  <div class="certs-track">
+    <!-- Doubled for infinite loop -->
+    <div class="cert-item"><div class="cert-badge">HRD</div><div><p class="cert-name">HRD Antwerp</p><p class="cert-desc">Uluslararası Pırlanta Sertifikası</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">GIA</div><div><p class="cert-name">GIA Sertifikası</p><p class="cert-desc">Gemological Institute of America</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">✦</div><div><p class="cert-name">Özel Tasarım</p><p class="cert-desc">Her parça kişiye özel</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">⚜</div><div><p class="cert-name">Yaşam Boyu Garanti</p><p class="cert-desc">Tüm ürünlerde geçerli</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">18K</div><div><p class="cert-name">18 Ayar Altın</p><p class="cert-desc">Sarı · Beyaz · Rose</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">PT</div><div><p class="cert-name">Platin İşçilik</p><p class="cert-desc">950 Platin seçeneği</p></div></div>
+    <span class="cert-sep">◆</span>
+    <!-- Repeat -->
+    <div class="cert-item"><div class="cert-badge">HRD</div><div><p class="cert-name">HRD Antwerp</p><p class="cert-desc">Uluslararası Pırlanta Sertifikası</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">GIA</div><div><p class="cert-name">GIA Sertifikası</p><p class="cert-desc">Gemological Institute of America</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">✦</div><div><p class="cert-name">Özel Tasarım</p><p class="cert-desc">Her parça kişiye özel</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">⚜</div><div><p class="cert-name">Yaşam Boyu Garanti</p><p class="cert-desc">Tüm ürünlerde geçerli</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">18K</div><div><p class="cert-name">18 Ayar Altın</p><p class="cert-desc">Sarı · Beyaz · Rose</p></div></div>
+    <span class="cert-sep">◆</span>
+    <div class="cert-item"><div class="cert-badge">PT</div><div><p class="cert-name">Platin İşçilik</p><p class="cert-desc">950 Platin seçeneği</p></div></div>
+  </div>
+</div>
+
+<!-- ── ABOUT ─────────────────────────────── -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-visual reveal from-left">
+        <div style="position:relative; width:100%;">
+          <div class="about-frame"></div>
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <img class="about-photo" src="img/about-diamond.jpg" alt="Jasmine Atölyesi'nde işlenmiş pırlanta yakın çekim" loading="lazy">
+              <span>Jasmine Atolyesi</span>
+            </div>
+          </div>
+          <div class="about-years">
+            <span class="about-years-num" data-count="15" data-suffix="+">0</span>
+            <span class="about-years-text">Yıl Deneyim</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="about-tag-inline">◆ Jasmine Hakkında</span>
+        <h2 class="about-heading">
+          Pırlantanın Sanatı,<br /><em>Kişinin Ruhunda</em>
+        </h2>
+        <p class="about-body">
+          Jasmine Pırlanta Atolyesi olarak, 15 yıllık tecrübemizle her müşterimizin hikâyesini benzersiz bir mücevherde yaşatıyoruz. Dünya standartlarındaki HRD ve GIA sertifikalı pırlantalar ile kişiye özel tasarım anlayışımızı birleştirerek, yalnızca size ait parçalar yaratıyoruz.
+        </p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="about-feat-icon">◆</div>
+            <div>
+              <p class="about-feat-title">HRD &amp; GIA Sertifikalı Pırlantalar</p>
+              <p class="about-feat-desc">Tüm pırlantalarımız HRD Antwerp ve GIA gibi dünya çapında tanınan, akreditasyonlu laboratuvarlarda sertifikalandırılmıştır. Her taş için sertifika belgesi tarafınıza iletilir.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">✦</div>
+            <div>
+              <p class="about-feat-title">Kişiye Özel Tasarım</p>
+              <p class="about-feat-desc">3D modelleme, el çizimi ve el işçiliği ile tamamen size özgü, dünyada tek olan takılar tasarlıyoruz. Fikrinizden ilhama, ilhamdan gerçeğe.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">⚜</div>
+            <div>
+              <p class="about-feat-title">Yaşam Boyu Garanti &amp; Bakım</p>
+              <p class="about-feat-desc">Her parçamız yaşam boyu garanti, ücretsiz yıllık bakım ve küçük onarım hizmetiyle birlikte gelir. Yatırımınızı sonsuza dek koruyoruz.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">◈</div>
+            <div>
+              <p class="about-feat-title">Şeffaf Fiyatlama</p>
+              <p class="about-feat-desc">Pırlanta ağırlığı, kalite ve işçilik maliyeti detaylı olarak paylaşılır. Gizli ücret, sürpriz fatura yoktur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── 4C REHBER ──────────────────────────── -->
+<section id="four-c" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Pırlanta Bilgisi</span>
+      <h2 class="section-title">Pırlantanın <em>4C</em> Sırrı</h2>
+      <p class="section-desc">Doğru pırlantayı seçmek için bilmeniz gereken dört temel kriter. Uzmanlarımız size en uygun kombinasyonu bulmakta yardımcı olur.</p>
+    </div>
+
+    <div class="fourc-grid">
+
+      <div class="fourc-card reveal" data-delay="0">
+        <span class="fourc-letter">C</span>
+        <div class="fourc-icon">✂️</div>
+        <h3 class="fourc-title">Cut</h3>
+        <p class="fourc-subtitle">Kesim</p>
+        <p class="fourc-body">Kesim kalitesi, pırlantanın ışığı nasıl yansıttığını belirler. Mükemmel bir kesim, taşın "ateş" ve "parıltı"sını maksimuma çıkarır. GIA'nın 5 kategorisi: Excellent, Very Good, Good, Fair, Poor.</p>
+        <div class="fourc-scale">
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">EX</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="100%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">VG</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="80%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">G</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="58%" style="width:0"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fourc-card reveal" data-delay="100">
+        <span class="fourc-letter">C</span>
+        <div class="fourc-icon">🎨</div>
+        <h3 class="fourc-title">Color</h3>
+        <p class="fourc-subtitle">Renk</p>
+        <p class="fourc-body">Renk skalası D (renksiz, en değerli) ile Z (sarı ton) arasındadır. D–F arası "renksiz", G–J arası "neredeyse renksiz" kabul edilir ve en çok tercih edilen aralıktır.</p>
+        <div class="fourc-scale">
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">D-F</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="100%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">G-J</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="75%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">K-M</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="45%" style="width:0"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fourc-card reveal" data-delay="200">
+        <span class="fourc-letter">C</span>
+        <div class="fourc-icon">🔬</div>
+        <h3 class="fourc-title">Clarity</h3>
+        <p class="fourc-subtitle">Berraklık</p>
+        <p class="fourc-body">Berraklık, taşın içindeki doğal dahil (inclusion) ve dış çizik (blemish) miktarını ifade eder. FL (kusursuz) ile I3 (gözle görülen dahiller) arasında 11 kademe mevcuttur.</p>
+        <div class="fourc-scale">
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">FL</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="100%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">VS1</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="82%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">SI1</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="55%" style="width:0"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fourc-card reveal" data-delay="300">
+        <span class="fourc-letter">C</span>
+        <div class="fourc-icon">⚖️</div>
+        <h3 class="fourc-title">Carat</h3>
+        <p class="fourc-subtitle">Karat (Ağırlık)</p>
+        <p class="fourc-body">Karat, pırlantanın ağırlığıdır. 1 karat = 0.20 gram. Boyut görünümü kesim şekline göre değişir; örneğin oval kesim round'a göre aynı karatta daha büyük görünür.</p>
+        <div class="fourc-scale">
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">2ct</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="100%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">1ct</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="65%" style="width:0"></div></div>
+          </div>
+          <div class="fourc-scale-row">
+            <span class="fourc-scale-label">0.5ct</span>
+            <div class="fourc-scale-bar"><div class="fourc-scale-fill" data-width="38%" style="width:0"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:56px;" class="reveal">
+      <p style="color:var(--gray);font-size:0.85rem;margin-bottom:24px;">Hangi kombinasyonun size uygun olduğundan emin değil misiniz?</p>
+      <a href="#contact" class="btn btn-gold-outline">Ücretsiz Danışmanlık Al</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── COLLECTIONS ────────────────────────── -->
+<section id="collections" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Koleksiyonlarımız</span>
+      <h2 class="section-title">Seçkin <em>Pırlanta</em> Koleksiyonu</h2>
+      <p class="section-desc">Her parça, dünya standartlarında sertifikalı pırlantalar ve el işçiliğinin mükemmel uyumunu yansıtır.</p>
+    </div>
+
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">Tümü</button>
+      <button class="filter-tab" data-filter="yuzuk">Yüzükler</button>
+      <button class="filter-tab" data-filter="kolye">Kolyeler</button>
+      <button class="filter-tab" data-filter="bilezik">Bilezikler</button>
+      <button class="filter-tab" data-filter="kupe">Küpeler</button>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card reveal" data-category="yuzuk" data-modal="solitaire">
+        <div class="product-img">
+          <img class="product-photo" src="img/solitaire-ring.jpg" alt="Solitaire Tektaş Yüzük" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Yüzük</span>
+          <div class="product-gem">💍</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Solitaire Tektaş Yüzük')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Solitaire Tektaş</h3>
+          <p class="product-detail">Round Brilliant · 18K Beyaz Altın<br />0.30ct – 3.00ct · IF–VS1</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">GIA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="kolye" data-modal="tennis">
+        <div class="product-img">
+          <img class="product-photo" src="img/pearl-necklace.jpg" alt="Tennis Kolye" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Kolye</span>
+          <div class="product-gem">📿</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Tennis Kolye')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Tennis Kolye</h3>
+          <p class="product-detail">Round Brilliant · 18K Sarı/Beyaz Altın<br />2.00ct – 6.00ct toplam</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">HRD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="yuzuk" data-modal="halo">
+        <div class="product-img">
+          <img class="product-photo" src="img/halo-ring.jpg" alt="Halo Nişan Yüzüğü" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Nişan</span>
+          <div class="product-gem">💎</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Halo Nişan Yüzüğü')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Halo Nişan Yüzüğü</h3>
+          <p class="product-detail">Cushion/Round/Oval · 18K Rose Altın<br />0.70ct – 2.00ct merkez + halo</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">GIA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="kupe" data-modal="stud">
+        <div class="product-img">
+          <img class="product-photo" src="img/diamond-macro.jpg" alt="Solitaire Stud Küpe" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Küpe</span>
+          <div class="product-gem">✨</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Stud Küpe')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Solitaire Stud Küpe</h3>
+          <p class="product-detail">Round Brilliant · 18K Beyaz Altın<br />0.20ct – 1.00ct (tekil)</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">HRD</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="bilezik" data-modal="eternity">
+        <div class="product-img">
+          <img class="product-photo" src="img/diamond-bracelet.jpg" alt="Eternity Bileklik" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Bileklik</span>
+          <div class="product-gem">⭐</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Eternity Bileklik')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Eternity Bileklik</h3>
+          <p class="product-detail">Round Brilliant / Baguette · 18K Altın<br />2.00ct – 8.00ct toplam</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">GIA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="kolye" data-modal="princess">
+        <div class="product-img">
+          <img class="product-photo" src="img/princess-ring.jpg" alt="Princess Cut Solitaire" loading="lazy">
+          <div class="product-img-bg"></div>
+          <span class="product-tag">Kolye</span>
+          <div class="product-gem">🌟</div>
+          <div class="product-overlay">
+            <button class="btn btn-gold-outline" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation()">Detayları Gör</button>
+            <button class="btn btn-whatsapp" style="padding:12px 28px;font-size:0.66rem;" onclick="event.stopPropagation();openWhatsApp('Princess Cut Kolye')">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name">Princess Cut Solitaire</h3>
+          <p class="product-detail">Princess Cut · 18K Beyaz Altın<br />0.50ct – 2.00ct</p>
+          <div class="product-footer">
+            <span class="product-price">Fiyat İçin İletişim</span>
+            <span class="product-cert-tag">HRD</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Product Modal -->
+<div id="product-modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-visual">
+      <div id="modal-gem" class="modal-gem">💎</div>
+    </div>
+    <div class="modal-content" style="position:relative;">
+      <button class="modal-close" id="modal-close" aria-label="Kapat">✕</button>
+      <p id="modal-category" class="modal-category"></p>
+      <h2 id="modal-name" class="modal-name"></h2>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div id="modal-specs" class="modal-specs"></div>
+      <div id="modal-certs" class="modal-certs"></div>
+      <button id="modal-wa-btn" class="btn btn-whatsapp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Hemen Bilgi Al
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ── CUSTOM DESIGN ───────────────────────── -->
+<section id="custom" class="section">
+  <div class="container">
+    <div class="custom-grid">
+
+      <div class="reveal">
+        <span class="section-tag">Özel Tasarım Atölyesi</span>
+        <h2 class="section-title" style="text-align:left;margin-bottom:24px;">
+          Hayalinizdeki Takıyı<br /><em>Birlikte Yaratalım</em>
+        </h2>
+        <p style="color:var(--gray-light);font-size:0.88rem;line-height:1.9;margin-bottom:40px;">
+          Fikrinizden ilhama, ilhamdan tasarıma, tasarımdan mücevhere... Her adımda sizinle birlikte yürüyoruz.
+        </p>
+        <div class="custom-steps">
+          <div class="custom-step">
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <p class="step-title">İlk Görüşme &amp; Fikir</p>
+              <p class="step-desc">Hayallerinizi dinliyoruz. Tarz, bütçe, kullanım amacı ve kişisel detayları birlikte belirliyoruz. WhatsApp veya yüz yüze görüşme.</p>
+            </div>
+          </div>
+          <div class="custom-step">
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <p class="step-title">Pırlanta Seçimi</p>
+              <p class="step-desc">HRD veya GIA sertifikalı pırlantaları birlikte inceliyor, bütçenize ve beklentinize en uygun taşı seçiyoruz.</p>
+            </div>
+          </div>
+          <div class="custom-step">
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <p class="step-title">3D Tasarım &amp; Onay</p>
+              <p class="step-desc">Uzman tasarımcılarımız el çizimi ve 3D modelleme ile taslakları hazırlar. Onayınız alınmadan üretime geçilmez.</p>
+            </div>
+          </div>
+          <div class="custom-step">
+            <span class="step-num">04</span>
+            <div class="step-body">
+              <p class="step-title">El İşçiliği &amp; Kalite Kontrol</p>
+              <p class="step-desc">Usta kuyumcularımız tasarımı hayata geçirir. Her parça, teslim öncesi titiz kalite kontrolünden geçer.</p>
+            </div>
+          </div>
+          <div class="custom-step">
+            <span class="step-num">05</span>
+            <div class="step-body">
+              <p class="step-title">Sertifika &amp; Teslim</p>
+              <p class="step-desc">Pırlanta sertifikası, garanti belgesi ve özel ambalajıyla lüks bir deneyimle teslim edilir. İsterseniz kapınıza kadar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="custom-visual reveal from-right">
+        <div class="custom-showcase">
+          <img class="custom-photo" src="img/diamond-macro.jpg" alt="Özel tasarım süreci — pırlanta yakın çekim" loading="lazy">
+          <div class="custom-big-gem">💎</div>
+        </div>
+
+        <div>
+          <p style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Altın Seçenekleri</p>
+          <div class="material-grid">
+            <div class="material-item"><span class="material-dot yellow"></span>18K Sarı Altın</div>
+            <div class="material-item"><span class="material-dot white"></span>18K Beyaz Altın</div>
+            <div class="material-item"><span class="material-dot rose"></span>18K Rose Altın</div>
+            <div class="material-item"><span class="material-dot platin"></span>950 Platin</div>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Pırlanta Kesim Seçenekleri</p>
+          <div class="cut-tags">
+            <span class="cut-tag">Round Brilliant</span>
+            <span class="cut-tag">Princess</span>
+            <span class="cut-tag">Cushion</span>
+            <span class="cut-tag">Oval</span>
+            <span class="cut-tag">Emerald</span>
+            <span class="cut-tag">Pear</span>
+            <span class="cut-tag">Marquise</span>
+            <span class="cut-tag">Radiant</span>
+            <span class="cut-tag">Heart</span>
+            <span class="cut-tag">Asscher</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center;">
+          Özel Tasarım Başlat
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY ────────────────────────────── -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Galeri</span>
+      <h2 class="section-title">Atölyeden <em>Seçmeler</em></h2>
+      <p class="section-desc">Gerçekleştirdiğimiz özel tasarımlardan ve koleksiyonumuzdan bir seçki.</p>
+    </div>
+    <div class="gallery-slider reveal">
+      <div class="gallery-track">
+        <div class="gallery-slide"><img class="gallery-photo" src="img/solitaire-ring.jpg" alt="Solitaire Tektaş" loading="lazy"><div class="gallery-slide-gem">💍</div><p class="gallery-slide-label">Solitaire Tektaş</p></div>
+        <div class="gallery-slide"><img class="gallery-photo" src="img/halo-ring.jpg" alt="Halo Nişan" loading="lazy"><div class="gallery-slide-gem">💎</div><p class="gallery-slide-label">Halo Nişan</p></div>
+        <div class="gallery-slide"><img class="gallery-photo" src="img/pearl-necklace.jpg" alt="Tennis Kolye" loading="lazy"><div class="gallery-slide-gem">📿</div><p class="gallery-slide-label">Tennis Kolye</p></div>
+        <div class="gallery-slide"><img class="gallery-photo" src="img/diamond-macro.jpg" alt="Stud Küpe" loading="lazy"><div class="gallery-slide-gem">✨</div><p class="gallery-slide-label">Stud Küpe</p></div>
+        <div class="gallery-slide"><img class="gallery-photo" src="img/diamond-bracelet.jpg" alt="Eternity Bileklik" loading="lazy"><div class="gallery-slide-gem">⭐</div><p class="gallery-slide-label">Eternity Bileklik</p></div>
+        <div class="gallery-slide"><img class="gallery-photo" src="img/princess-ring.jpg" alt="Özel Tasarım" loading="lazy"><div class="gallery-slide-gem">🌟</div><p class="gallery-slide-label">Özel Tasarım</p></div>
+      </div>
+    </div>
+    <div class="gallery-controls">
+      <button class="gallery-btn" id="gallery-prev">&#8592;</button>
+      <div class="gallery-dots">
+        <div class="gallery-dot active"></div>
+        <div class="gallery-dot"></div>
+        <div class="gallery-dot"></div>
+        <div class="gallery-dot"></div>
+      </div>
+      <button class="gallery-btn" id="gallery-next">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESS ────────────────────────────── -->
+<section id="process" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Süreç</span>
+      <h2 class="section-title">Mücevheriniz <em>Nasıl</em> Doğuyor?</h2>
+    </div>
+    <div class="process-grid reveal">
+      <div class="process-step">
+        <div class="process-circle">1</div>
+        <p class="process-title">İletişim</p>
+        <p class="process-desc">WhatsApp veya form üzerinden ulaşın</p>
+      </div>
+      <div class="process-step">
+        <div class="process-circle">2</div>
+        <p class="process-title">Danışmanlık</p>
+        <p class="process-desc">Bütçe ve tasarım görüşmesi, ücretsiz</p>
+      </div>
+      <div class="process-step">
+        <div class="process-circle">3</div>
+        <p class="process-title">Taş Seçimi</p>
+        <p class="process-desc">Sertifikalı pırlantalardan kişisel seçim</p>
+      </div>
+      <div class="process-step">
+        <div class="process-circle">4</div>
+        <p class="process-title">3D Tasarım</p>
+        <p class="process-desc">Modelleme, onay, revizyon hakkı</p>
+      </div>
+      <div class="process-step">
+        <div class="process-circle">5</div>
+        <p class="process-title">Üretim</p>
+        <p class="process-desc">El işçiliği, 10 – 21 iş günü</p>
+      </div>
+      <div class="process-step">
+        <div class="process-circle">✦</div>
+        <p class="process-title">Teslim</p>
+        <p class="process-desc">Sertifika + garanti + özel ambalaj</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY US ──────────────────────────────── -->
+<section id="why" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Neden Jasmine?</span>
+      <h2 class="section-title">Fark Yaratan <em>6 Neden</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">🏆</div>
+        <h3 class="why-title">Uluslararası Sertifika</h3>
+        <p class="why-body">HRD Antwerp ve GIA — dünyanın en saygın iki laboratuvarının sertifikasıyla her pırlanta güvence altındadır. Her sertifika müşteriye teslim edilir.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">✍️</div>
+        <h3 class="why-title">Tamamen Kişiye Özel</h3>
+        <p class="why-body">Aynı tasarımı iki kez yapmıyoruz. Her parça sıfırdan, yalnızca sizin için tasarlanır ve üretilir. Dünyada tek olan bir mücevherin sahibi olursunuz.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">💎</div>
+        <h3 class="why-title">En Kaliteli Taşlar</h3>
+        <p class="why-body">Yalnızca IF–VS1 berraklık ve D–G renk grubundan, Excellent kesim pırlantalar kullanıyoruz. Her taş, uzman gözüyle seçilir.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">🤝</div>
+        <h3 class="why-title">Şeffaf Fiyatlama</h3>
+        <p class="why-body">Pırlanta ağırlığı, kalite ve işçilik maliyeti kalemler halinde paylaşılır. Gizli ücret, sürpriz fatura yoktur.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">♾️</div>
+        <h3 class="why-title">Yaşam Boyu Garanti</h3>
+        <p class="why-body">Bakım, temizlik ve küçük onarımlar sonsuza dek ücretsizdir. Satın aldıktan sonra da yanınızdayız.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon-wrap">🚚</div>
+        <h3 class="why-title">Sigortalı Teslimat</h3>
+        <p class="why-body">Türkiye geneli ve yurt dışına sigortalı, hızlı kargo. İsterseniz elden teslim. Her teslimat takip edilebilir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ───────────────────────── -->
+<section id="testimonials" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Referanslar</span>
+      <h2 class="section-title">Müşterilerimiz <em>Konuşuyor</em></h2>
+    </div>
+
+    <div class="testimonials-slider reveal">
+      <div class="testimonials-track">
+
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <p class="testimonial-quote">"</p>
+            <h3 class="testimonial-name">Ayşe K.</h3>
+            <p class="testimonial-title">İstanbul</p>
+            <p class="testimonial-product">💍 Nişan Yüzüğü</p>
+          </div>
+          <div class="testimonial-right">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Nişan yüzüğümü Jasmine'e sipariş ettim ve hayalimden bile güzel çıktı. GIA sertifikasıyla gönül rahatlığı paha biçilemez. Tasarım sürecinde her adımı takip edebildim, revizyon hakkı da kullandım. Kesinlikle tavsiye ediyorum."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar">A</div>
+              <div>
+                <p class="testimonial-info-name">Ayşe K.</p>
+                <p class="testimonial-info-loc">İstanbul · Nişan Yüzüğü</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <p class="testimonial-quote">"</p>
+            <h3 class="testimonial-name">Mehmet B.</h3>
+            <p class="testimonial-title">Ankara</p>
+            <p class="testimonial-product">📿 Tennis Kolye</p>
+          </div>
+          <div class="testimonial-right">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Eşime 10. yıl hediyesi olarak tennis kolye sipariş ettim. Hem tasarım süreci hem de kalite mükemmeldi. 3 haftada her şey tamamlandı. Eşim kolye için 'hayatımın en güzel hediyesi' dedi. Teşekkürler Jasmine!"</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar">M</div>
+              <div>
+                <p class="testimonial-info-name">Mehmet B.</p>
+                <p class="testimonial-info-loc">Ankara · Tennis Kolye</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <p class="testimonial-quote">"</p>
+            <h3 class="testimonial-name">Zeynep T.</h3>
+            <p class="testimonial-title">İzmir</p>
+            <p class="testimonial-product">💎 Özel Tasarım</p>
+          </div>
+          <div class="testimonial-right">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Jasmine'de özel tasarım deneyimi harikaydı. Sadece kaba bir fikrimle gittim; 3D modellerle hayalimin gerçeğe dönüşümünü adım adım izledim. HRD sertifikası güven verici, şeffaf fiyatlama ise sürpriz faturayla karşılaşmayacağımı hissettirdi."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar">Z</div>
+              <div>
+                <p class="testimonial-info-name">Zeynep T.</p>
+                <p class="testimonial-info-loc">İzmir · Özel Tasarım Yüzük</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-left">
+            <p class="testimonial-quote">"</p>
+            <h3 class="testimonial-name">Nihal Ö.</h3>
+            <p class="testimonial-title">Almanya</p>
+            <p class="testimonial-product">💍 Tektaş Yüzük</p>
+          </div>
+          <div class="testimonial-right">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Almanya'dan sipariş verdim, hiçbir sorun çıkmadı. Sigortalı kargo, takip kodu, özel ambalaj. Yüzük mükemmel geldi. Uluslararası müşterilere de aynı özeni göstermeleri gerçekten değerli. Bir dahaki siparişim için sabırsızlanıyorum."</p>
+            <div class="testimonial-meta">
+              <div class="testimonial-avatar">N</div>
+              <div>
+                <p class="testimonial-info-name">Nihal Ö.</p>
+                <p class="testimonial-info-loc">Almanya · Solitaire Yüzük</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="slider-nav">
+      <button class="slider-btn" id="test-prev">&#8592;</button>
+      <div class="slider-dots">
+        <div class="slider-dot active" data-slider="testimonials"></div>
+        <div class="slider-dot" data-slider="testimonials"></div>
+        <div class="slider-dot" data-slider="testimonials"></div>
+        <div class="slider-dot" data-slider="testimonials"></div>
+      </div>
+      <button class="slider-btn" id="test-next">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ────────────────────────────────── -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Sıkça Sorulan Sorular</span>
+      <h2 class="section-title">Aklınızdaki <em>Sorular</em></h2>
+    </div>
+
+    <div class="faq-grid">
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">HRD ve GIA sertifikası nedir, farkı nedir?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">HRD (Hoge Raad voor Diamant) Belçika/Antwerp merkezli, GIA (Gemological Institute of America) ise ABD merkezli dünyaca tanınan pırlanta laboratuvarlarıdır. Her ikisi de pırlantanın 4C özelliklerini (Kesim, Renk, Berraklık, Karat) bağımsız olarak değerlendirip sertifika düzenler. Aralarındaki küçük farklar değerlendirme yöntemi ve standartlarındadır; her iki sertifika da uluslararası geçerliliğe sahiptir.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Özel tasarım için nasıl sipariş verebilirim?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">WhatsApp, telefon veya web formumuz aracılığıyla bize ulaşabilirsiniz. İlk görüşme tamamen ücretsizdir. Fikrinizi paylaşmanız yeterli; uzman ekibimiz süreci sizinle birlikte yönetir. Tasarım onaylanmadan üretim başlamaz.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Üretim süresi ne kadar?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Hazır koleksiyon ürünleri 3–7 iş günü içinde teslim edilebilir. Kişiye özel tasarım ürünleri ise tasarım karmaşıklığına göre 10 ile 21 iş günü arasında tamamlanır. Özel tarihler (nişan, doğum günü, evlilik yıl dönümü) için önceden sipariş vermenizi öneririz.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Yurt dışına teslimat yapıyor musunuz?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Evet, Avrupa başta olmak üzere dünya genelinde sigortalı kargo ile teslimat yapıyoruz. Kargonuzun takip kodu gönderilir, paket özel güvenli ambalajla hazırlanır. Gümrük prosedürleri hakkında destek için bize ulaşabilirsiniz.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Pırlantanın gerçekliğini nasıl doğrulayabilirim?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Her pırlantayla birlikte orijinal HRD veya GIA sertifikası teslim edilir. Sertifika üzerindeki numara ve taşın özellikleri, ilgili laboratuvarın web sitesinden online olarak doğrulanabilir. Pırlantanın girdle (bel) bölgesine lazerle yazılmış sertifika numarasını 10x büyüteçle görebilirsiniz.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Yaşam boyu garanti neyi kapsar?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Yıllık profesyonel temizlik ve kontrol, küçük pençe onarımı (taşın düşme riski kontrolü), rodyum kaplama yenilemesi ve cilalama hizmetlerini kapsar. Normal kullanımda oluşan aşınmalar garanti kapsamındadır. Kaza kaynaklı kırılma/kayıp ise sigortalanabilir; önerimiz için bize danışın.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Fiyat aralığı nedir?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Fiyatlar pırlantanın karatiğine, kalitesine (4C), altın gramajına ve işçilik detayına göre değişir. Başlangıç fiyatları genellikle 500 USD'den başlamakla birlikte, en doğru fiyat bilgisini almak için bizi arayın veya form doldurun. İlk danışmanlık tamamen ücretsizdir.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-question">
+          <p class="faq-q-text">Eski takımı yenileyip üzerine pırlanta ekleyebilir miyim?</p>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p class="faq-answer-inner">Evet! Eski takılarınızı getirip yeniden tasarlayabilir, pırlanta ekleyebilir ya da yenisi için kullanılabilecek altın olarak değerlendirebiliriz. Bu "restorasyonlu yenileme" hizmeti için mevcut takınızın fotoğrafını bize gönderin, değerlendirme yapalım.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BAND ────────────────────────────── -->
+<div id="cta-band">
+  <div class="container">
+    <p class="cta-eyebrow">◆ Ücretsiz Danışmanlık</p>
+    <h2 class="cta-title">Hayalinizdeki <em>Pırlantayı</em><br />Bugün Tasarlayalım</h2>
+    <p class="cta-sub">İlk görüşme tamamen ücretsiz. Fikrinizi paylaşın, gerisini biz halledelim.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/905XXXXXXXXX?text=Merhaba%2C%20pırlanta%20tasarımı%20hakkında%20bilgi%20almak%20istiyorum." class="btn btn-whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp ile Ulaş
+      </a>
+      <a href="#contact" class="btn btn-outline">İletişim Formu</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── CONTACT ─────────────────────────────── -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">İletişim</span>
+      <h2 class="section-title">Bizimle <em>İletişime</em> Geçin</h2>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="reveal">
+        <h3 class="contact-info-heading">Sizi Dinlemeye<br />Hazırız</h3>
+        <p class="contact-info-sub" style="margin-bottom:36px;">Sorularınız veya özel tasarım talebiniz için bize ulaşın. İlk danışmanlık tamamen ücretsizdir.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <span class="contact-item-label">Adres</span>
+              <p class="contact-item-val">Kuyumcular Çarşısı, Kapalıçarşı<br />Fatih / İstanbul</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <span class="contact-item-label">Telefon</span>
+              <p class="contact-item-val"><a href="tel:+905XXXXXXXXX">+90 5XX XXX XX XX</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <span class="contact-item-label">E-posta</span>
+              <p class="contact-item-val"><a href="mailto:info@jasminepırlanta.com">info@jasminepırlanta.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div>
+              <span class="contact-item-label">Çalışma Saatleri</span>
+              <p class="contact-item-val">Pzt – Cmt: 09:00 – 19:00<br /><small style="color:var(--gray);font-size:0.75rem;">WhatsApp ile 7/24 mesaj atabilirsiniz</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-social" style="margin-top:32px;">
+          <a href="#" class="social-btn" aria-label="Instagram">IG</a>
+          <a href="#" class="social-btn" aria-label="Facebook">FB</a>
+          <a href="#" class="social-btn" aria-label="TikTok">TK</a>
+          <a href="#" class="social-btn" aria-label="Pinterest">PT</a>
+        </div>
+      </div>
+
+      <div class="reveal from-right">
+        <div class="contact-form-wrap">
+          <h3 class="form-title">Mesaj Gönderin</h3>
+          <p class="form-sub">En kısa sürede size geri döneceğiz.</p>
+
+          <div id="form-main">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Adınız *</label>
+                  <input type="text" class="form-input" placeholder="Adınız" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Soyadınız *</label>
+                  <input type="text" class="form-input" placeholder="Soyadınız" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">E-posta *</label>
+                  <input type="email" class="form-input" placeholder="email@örnek.com" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Telefon / WhatsApp</label>
+                  <input type="tel" class="form-input" placeholder="+90 5XX XXX XX XX" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">İlgi Alanı</label>
+                <select class="form-select">
+                  <option value="">Seçiniz</option>
+                  <option>Nişan / Evlilik Yüzüğü</option>
+                  <option>Özel Tasarım Takı</option>
+                  <option>Koleksiyon Ürünü</option>
+                  <option>Yatırımlık Pırlanta</option>
+                  <option>Hediye Takı</option>
+                  <option>Eski Takı Yenileme</option>
+                  <option>Diğer</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Bütçe Aralığı</label>
+                <select class="form-select">
+                  <option value="">Belirtmek istemiyorum</option>
+                  <option>500 – 1.500 USD</option>
+                  <option>1.500 – 3.000 USD</option>
+                  <option>3.000 – 6.000 USD</option>
+                  <option>6.000 – 12.000 USD</option>
+                  <option>12.000 USD üzeri</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Mesajınız</label>
+                <textarea class="form-textarea" placeholder="Hayalinizdeki tasarımı anlatın, sorularınızı yazın..."></textarea>
+              </div>
+              <div class="form-checkbox-row">
+                <input type="checkbox" id="consent" required />
+                <label for="consent">Kişisel verilerimin işlenmesine onay veriyorum.</label>
+              </div>
+              <button type="submit" class="btn btn-gold form-submit">Mesaj Gönder →</button>
+            </form>
+          </div>
+
+          <div id="form-success" class="form-success">
+            <span class="form-success-icon">✦</span>
+            <p class="form-success-msg">Mesajınız İletildi!</p>
+            <p class="form-success-sub">En kısa sürede sizinle iletişime geçeceğiz. WhatsApp'tan da ulaşabilirsiniz.</p>
+            <a href="https://wa.me/905XXXXXXXXX" class="btn btn-whatsapp" target="_blank" rel="noopener" style="margin-top:8px;">
+              <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp'tan Yaz
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <span class="footer-logo">Jasmine</span>
+        <span class="footer-logo-sub">Pırlanta Atolyesi</span>
+        <p class="footer-about">15 yıllık atolye deneyimi, HRD ve GIA uluslararası sertifikalı pırlantalar ve kişiye özel tasarım anlayışıyla her anınıza değer katıyoruz.</p>
+        <div class="contact-social" style="margin-top:0;">
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">FB</a>
+          <a href="#" class="social-btn">TK</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Sayfalar</p>
+        <ul class="footer-links">
+          <li><a href="#collections">Koleksiyonlar</a></li>
+          <li><a href="#four-c">4C Rehberi</a></li>
+          <li><a href="#custom">Özel Tasarım</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#faq">SSS</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Ürünler</p>
+        <ul class="footer-links">
+          <li><a href="#collections">Nişan Yüzükleri</a></li>
+          <li><a href="#collections">Tennis Kolyeler</a></li>
+          <li><a href="#collections">Eternity Bileklik</a></li>
+          <li><a href="#collections">Stud Küpeler</a></li>
+          <li><a href="#collections">Solitaire Yüzük</a></li>
+          <li><a href="#custom">Özel Tasarım</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Sertifikalarımız</p>
+        <div class="footer-certs">
+          <div class="footer-cert">
+            <span class="footer-cert-letter">HRD</span>
+            <div>
+              <span class="footer-cert-name">HRD Antwerp</span>
+              <span class="footer-cert-detail">Uluslararası Pırlanta Sertifikası</span>
+            </div>
+          </div>
+          <div class="footer-cert">
+            <span class="footer-cert-letter">GIA</span>
+            <div>
+              <span class="footer-cert-name">GIA Sertifikası</span>
+              <span class="footer-cert-detail">Gemological Inst. of America</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2024 Pırlanta Atolyesi Jasmine. Tüm hakları saklıdır.</p>
+      <div class="footer-legal">
+        <a href="#">Gizlilik Politikası</a>
+        <a href="#">KVKK</a>
+        <a href="#">Kullanım Koşulları</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── FLOATING ELEMENTS ──────────────────── -->
+<a href="https://wa.me/905XXXXXXXXX?text=Merhaba%2C%20pırlanta%20hakkında%20bilgi%20almak%20istiyorum." class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişim">
+  <div class="whatsapp-pulse"></div>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="whatsapp-tooltip">Hemen Yazın</span>
+</a>
+
+<a href="#hero" class="back-to-top" aria-label="Yukarı çık">↑</a>
+
+<!-- Mobile Sticky CTA -->
+<div class="mobile-cta-bar">
+  <a href="tel:+905XXXXXXXXX" class="btn btn-outline">📞 Ara</a>
+  <a href="https://wa.me/905XXXXXXXXX" class="btn btn-whatsapp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+  <a href="#contact" class="btn btn-gold">Teklif Al</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
