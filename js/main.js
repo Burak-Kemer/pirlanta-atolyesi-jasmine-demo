@@ -378,7 +378,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── WhatsApp Helper ─────────────────────── */
   window.openWhatsApp = function(product = '') {
-    const base = 'https://wa.me/905XXXXXXXXX';
+    const base = 'https://wa.me/905411906440';
     const msg  = product
       ? `Merhaba, "${product}" hakkında bilgi almak istiyorum.`
       : 'Merhaba, pırlanta tasarımı hakkında bilgi almak istiyorum.';
