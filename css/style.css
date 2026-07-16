@@ -279,6 +279,21 @@ button { font-family: inherit; }
   background: var(--black);
 }
 
+.hero-photo {
+  position: absolute; inset: 0;
+  background-image: url("img/diamond-macro.jpg");
+  background-size: cover;
+  background-position: center 60%;
+  opacity: 0.9;
+}
+
+.hero-photo-overlay {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8,8,8,0.45) 0%, rgba(8,8,8,0.25) 45%, rgba(8,8,8,0.7) 100%),
+    linear-gradient(90deg, rgba(8,8,8,0.75) 0%, rgba(8,8,8,0.15) 40%, rgba(8,8,8,0.15) 60%, rgba(8,8,8,0.75) 100%);
+}
+
 .hero-particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .hero-particle {
   position: absolute; border-radius: 50%;
